@@ -1,0 +1,17 @@
+[package]
+name = "tft-fight-model"
+version = "19.2.0"
+edition = "2021"
+license = "MIT"
+description = "Teamfight Tactics fight prediction (Set 19, patch 19.2)"
+
+[features]
+cuda = []
+download = ["tch/download-libtorch"]
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+tch = "=0.24.0"
+
+[profile.release]
+opt-level = 3

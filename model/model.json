@@ -1,0 +1,17 @@
+{
+ "format": "tft-fight-model",
+ "patch": "19.2",
+ "config": {
+  "d": 512,
+  "heads": 8,
+  "layers": 5,
+  "ff": 1536,
+  "n_champions": 180,
+  "n_items": 185,
+  "n_traits": 53,
+  "n_augments": 375,
+  "n_charms": 12,
+  "n_encounters": 27,
+  "win_temperature": 1
+ }
+}
