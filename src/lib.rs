@@ -3,9 +3,14 @@ pub mod inputs;
 pub mod model;
 pub mod statics;
 
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 use tch::{nn, Device, Kind, Tensor};
+
+/// The model's folder in this repository.
+pub fn folder() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("model")
+}
 
 pub struct Judge {
     _vs: nn::VarStore,
